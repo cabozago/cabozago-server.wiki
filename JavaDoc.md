@@ -1,4 +1,4 @@
-## 클래스,인터페이스,메서드 JavaDoc 주석 작성 하기
+## JavaDoc 주석 작성 하기
 
 참고 : IDE Tool에서 /** Enter 치면 JavaDoc 작성 가능
 
